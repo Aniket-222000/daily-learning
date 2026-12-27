@@ -4,6 +4,7 @@ Updated automatically every day via GitHub Actions.
 
 ## Recent entries
 
+- [2026-12-27](entries/2026-12-27.md)
 - [2026-12-26](entries/2026-12-26.md)
 - [2026-12-25](entries/2026-12-25.md)
 - [2026-12-24](entries/2026-12-24.md)
@@ -33,7 +34,6 @@ Updated automatically every day via GitHub Actions.
 - [2026-11-28](entries/2026-11-28.md)
 - [2026-11-27](entries/2026-11-27.md)
 - [2026-11-26](entries/2026-11-26.md)
-- [2026-11-25](entries/2026-11-25.md)
 
 ---
-*239 entries total.*
+*240 entries total.*
